@@ -1,2 +1,7 @@
-# Gitviva
-AI GitHub commit analyzer: scores real engineering effort vs. bulk copy-paste, generates a README and resume bullets, and runs a viva grounded in your actual commits. FastAPI + Next.js + Groq/Gemini.
+# GitViva
+AI GitHub commit analyzer, authenticity auditor and viva coach.
+
+- `backend/`: FastAPI + httpx + Python `ast` + Groq/Gemini (`/analyze-repo`, `/grade-viva`)
+- `frontend/`: Next.js 14, Tailwind, Framer Motion, Recharts, Mermaid
+
+See `DEPLOYMENT.md` for local setup, keys, and Vercel + Render/Hugging Face deployment.
